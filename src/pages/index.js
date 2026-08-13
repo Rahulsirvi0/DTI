@@ -1,0 +1,10 @@
+// src/pages/index.js
+export { default as Landing } from './Landing'
+export { default as Login } from './Login'
+export { default as Signup } from './Signup'
+export { default as StudentDashboard } from './StudentDashboard'
+export { default as Menu } from './Menu'
+export { default as Cart } from './Cart'
+// export { default as Slots } from './Slots'
+export { default as TokenConfirmation } from './TokenConfirmation'
+export { default as OrderHistory } from './OrderHistory'

@@ -1,0 +1,61 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --food-saffron: #f59e0b;
+  --food-tomato: #ef4444;
+  --food-coriander: #16a34a;
+  --food-cream: #fff7ed;
+  --food-ink: #2b2118;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-stone-900;
+    font-family: 'Poppins', sans-serif;
+    background:
+      radial-gradient(circle at 10% 0%, rgba(245, 158, 11, 0.16), transparent 35%),
+      radial-gradient(circle at 90% 10%, rgba(239, 68, 68, 0.12), transparent 30%),
+      radial-gradient(circle at 30% 90%, rgba(22, 163, 74, 0.1), transparent 30%),
+      linear-gradient(180deg, #fffaf3 0%, #fffdf9 45%, #fff7ed 100%);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Merriweather', serif;
+    color: var(--food-ink);
+  }
+  
+  * {
+    @apply scroll-smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/85 backdrop-blur-lg border border-amber-100 shadow-xl;
+  }
+  
+  .gradient-bg {
+    background-image: linear-gradient(140deg, var(--food-saffron), #f97316 45%, var(--food-tomato));
+  }
+
+  .food-shell {
+    @apply rounded-3xl border border-orange-100 bg-white/85 shadow-xl backdrop-blur-sm;
+  }
+
+  .page-wrap {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .hover-scale {
+    @apply transition-transform duration-300 hover:scale-105;
+  }
+  
+  .skeleton {
+    @apply animate-pulse bg-gradient-to-r from-gray-200 via-gray-100 to-gray-200 bg-[length:200%_100%];
+  }
+}
